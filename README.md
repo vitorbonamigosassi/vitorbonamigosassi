@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**vitorbonamigosassi/vitorbonamigosassi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working with React + Express applications and breathing documentations.
+I've implemented a monorepo for the company I work on and manage it's packages and projects, it even uses Husky to normalize our commit messages!
 
-Here are some ideas to get you started:
+My focus on reading shifts between:
+- Typescript
+- Turborepo
+- Biome
+- NestJS
+- Fastify
+- GraphQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Also on the side I've been creating projects using Python (Flask web applications) and Java.
